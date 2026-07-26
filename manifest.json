@@ -1,0 +1,10 @@
+{
+  "id": "blank-page",
+  "name": "Blank Page",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.0",
+  "description": "One click and you are typing. Creates a note that is already named, filed and tagged, from the folder menu, the ribbon, a hotkey or a URL.",
+  "author": "Joshua Azze Distel",
+  "authorUrl": "https://github.com/joshazze",
+  "isDesktopOnly": false
+}
